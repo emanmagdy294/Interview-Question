@@ -1,0 +1,46 @@
+<!-- start navBar -->
+<nav class="navbar navBg navbar-expand-lg py-1">
+    <div class="container text-center m-auto">
+        <div class="d-flex justify-content-between" style="direction: ltr; text-align: left;">
+            <a class="nav-link links-hover link" routerLink="htm">
+                <img src="assets/images/checklist-3693113_960_720.jpg" class="logo ml-3 text-white"></a>
+            <span class="specialFont pl-1 logoText font-weight-bolder">Questions</span>
+        </div>
+        <ul class="navbar-nav m-auto  mt-lg-0" [ngClass]="{'openMenu':isOpen}">
+            <label for="check" class="close text-dark">
+                <i class="fas fa-times"></i>
+            </label>
+
+            <li><a class="nav-link links-hover" routerLinkActive="active" routerLink="html">HTML</a>
+            </li>
+            <li>
+                <a class="nav-link links-hover" routerLinkActive="active" routerLink="css"> CSS
+                </a>
+            </li>
+            <li>
+                <a class="nav-link links-hover" routerLinkActive="active" routerLink="sass">SASS
+                </a>
+            </li>
+            <li>
+                <a class="nav-link links-hover" routerLinkActive="active" routerLink="js">
+                    JAVA SCRIPT
+                </a>
+            </li>
+            <li>
+                <a class="nav-link links-hover" routerLinkActive="active" routerLink="angular">ANGULAR
+                </a>
+            </li>
+
+            <li>
+                <a class="nav-link links-hover" routerLinkActive="active" routerLink="more">MORE RESOURCES
+                </a>
+            </li>
+        </ul>
+        <!-- Button trigger modal -->
+        <input type="checkbox" id="check" (change)="open($event)">
+        <label for="check" class="checkBtn">
+            <i class="fas fa-bars"></i>
+        </label>
+    </div>
+</nav>
+<!-- END navBar -->

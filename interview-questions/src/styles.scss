@@ -1,1 +1,98 @@
-/* You can add global styles to this file, and also import other style files */
+// main font 
+* {
+    font-family: 'Playfair Display', serif;
+    font-family: 'Roboto', sans-serif;
+}
+
+.specialFont {
+    font-family: 'Roboto', sans-serif !important;
+    font-family: 'Playfair Display SC', serif !important;
+    font-family: 'Playfair Display', serif !important;
+}
+
+.special {
+    font-family: 'Playfair Display SC', serif !important;
+}
+
+
+/* main color */
+.maincolor {
+    background: linear-gradient(to right, #05b693, #036b56);
+}
+
+.secondColor {
+    color: #036b56;
+}
+
+.secondColorBackground {
+    background-color: #036b56;
+}
+
+.colorBacground {
+    background-color: #05b693;
+}
+
+/* common style */
+input,
+textarea,
+button {
+    box-shadow: none !important;
+}
+
+.start {
+    text-align: start;
+}
+
+.clr {
+    clear: both;
+}
+
+.button {
+    background: linear-gradient(to right, #036b56, #05b693);
+    color: white;
+    border: none !important;
+}
+
+.button:hover {
+    background: linear-gradient(to right, #05b693, #036b56);
+    color: white;
+}
+
+/*  ************ input type number hide arrow **********  */
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.mainBackground {
+    background-image: url(assets/images/download.svg);
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+    font-style: italic;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+a:hover {
+    text-decoration: none;
+    color: #036b56;
+}
+
+ol {
+    font-size: 20px;
+}
+
+ol li {
+    line-height: 3rem;
+}
+
+ol li p {
+    font-weight: bolder;
+}
